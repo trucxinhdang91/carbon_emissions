@@ -1,0 +1,18 @@
+{
+  "kb_id": "KB-AEC-2026-001",
+  "entry_name": "Nội quy claim y khoa social media",
+  "category": "Medical Policy",
+  "subcategory": "Claims",
+  "version": "v1.0",
+  "effective_date": "2026-04-16",
+  "status": "APPROVED",
+  "confidence_level": "HIGH",
+  "requires_medical_approval": true,
+  "supersedes_previous": false,
+  "previous_id": null,
+  "tags": ["policy", "medical"],
+  "file_url": "https://example.com/kb/policy-v1.pdf",
+  "summary": "Các cụm từ được phép/không được phép khi truyền thông",
+  "key_rules": ["Không dùng claim chữa khỏi", "Dẫn nguồn đã duyệt"],
+  "usage_scope": "social_paid"
+}

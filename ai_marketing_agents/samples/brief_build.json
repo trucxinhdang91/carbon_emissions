@@ -1,0 +1,17 @@
+{
+  "request_id": "REQ-AEC-001",
+  "request_name": "Chiến dịch tư vấn cận thị trẻ em",
+  "request_source": "internal_marketing",
+  "service_product": ["Khám khúc xạ", "Gói tư vấn kiểm soát cận"],
+  "objective": "Lead",
+  "funnel_stage": "MOFU",
+  "channels": ["Website", "Facebook"],
+  "deadline_draft": "2026-04-20",
+  "deadline_final": "2026-04-25",
+  "priority": "HIGH",
+  "risk_level": "MEDIUM",
+  "medical_sensitive": true,
+  "human_owner": "marketing.manager@aec.vn",
+  "attached_assets": ["https://example.com/brief.pdf"],
+  "notes": "Ưu tiên booking tư vấn"
+}

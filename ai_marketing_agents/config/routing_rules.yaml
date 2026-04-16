@@ -1,0 +1,42 @@
+objective_to_agent:
+  Brand:
+    - hub
+    - content
+    - designer
+    - assistant
+  Lead:
+    - hub
+    - content
+    - designer
+    - assistant
+  Booking:
+    - hub
+    - content
+    - designer
+    - assistant
+  SEO Traffic:
+    - hub
+    - content
+    - assistant
+  Retention:
+    - hub
+    - content
+    - assistant
+
+content_type_map:
+  SEO Article: content
+  Social Post: content
+  Reel Script: content
+  TikTok Script: content
+  TVC Script: content
+  Ads Copy: content
+  Landing Page Copy: content
+
+design_type_map:
+  Social Static: designer
+  Carousel: designer
+  Banner Ad: designer
+  Landing Page Section: designer
+  Brochure: designer
+  Standee: designer
+  Storyboard Frame: designer

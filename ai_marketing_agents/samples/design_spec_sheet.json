@@ -1,0 +1,22 @@
+{
+  "brief_id": "BRIEF-REQ-AEC-001",
+  "request_id": "REQ-AEC-001",
+  "business_objective": "Lead",
+  "marketing_objective": "Lead",
+  "audience": "Phụ huynh có con 6-15 tuổi bị cận",
+  "funnel_stage": "MOFU",
+  "primary_channel": "Website",
+  "secondary_channels": ["Facebook"],
+  "key_message": "Phát hiện sớm giúp kiểm soát tiến triển cận",
+  "supporting_messages": ["Quy trình khám tiêu chuẩn", "Bác sĩ chuyên khoa mắt"],
+  "cta": "Đặt lịch tư vấn",
+  "must_use": ["Đội ngũ bác sĩ nhãn khoa"],
+  "must_avoid": ["Cam kết chữa khỏi"],
+  "approved_claims": ["Khám và tư vấn phác đồ theo từng ca"],
+  "proof_needed": ["Nguồn guideline nội bộ"],
+  "brand_guideline_version": "v2.1",
+  "content_direction_version": "v1.4",
+  "art_direction_version": "v1.2",
+  "ai_route": ["hub", "content", "designer", "assistant"],
+  "risk_notes": "Medical sensitive"
+}

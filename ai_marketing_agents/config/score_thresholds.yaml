@@ -1,0 +1,9 @@
+publish_readiness:
+  ready: 85
+  revise: 70
+  stop: 0
+
+process_review_trigger:
+  repeated_issue_count: 3
+  compliance_fail_count: 2
+  rework_rate_percent: 25

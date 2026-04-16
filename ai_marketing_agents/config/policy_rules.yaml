@@ -1,0 +1,7 @@
+medical_claims:
+  require_approved_claims: true
+  prohibited_terms:
+    - chữa khỏi hoàn toàn
+    - đảm bảo 100%
+knowledge_rules:
+  allow_unapproved_publish: false

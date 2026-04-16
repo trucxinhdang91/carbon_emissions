@@ -1,0 +1,10 @@
+{
+  "trigger_source": "qa",
+  "description": "Bị reject policy ads lặp lại trong tuần",
+  "repeated_count": 3,
+  "root_cause": "Prompt thiếu rule compliance",
+  "affected_steps": ["content", "qa", "publish"],
+  "proposed_fix": "Bổ sung checklist compliance trước publish",
+  "compliance_fail_count": 2,
+  "rework_rate_percent": 30
+}
