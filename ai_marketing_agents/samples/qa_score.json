@@ -1,0 +1,9 @@
+{
+  "linked_job_id": "JOB-CONTENT-001",
+  "job_type": "content",
+  "brief_fit": 88,
+  "brand_fit": 86,
+  "compliance_fit": 90,
+  "funnel_fit": 84,
+  "issue_types": ["minor wording"]
+}

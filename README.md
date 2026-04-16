@@ -1332,3 +1332,19 @@ id |company_name                                  |
 143|WOLF                                          |
 144|Xerox Corporation                             |
 145|ZHEJIANG WANFENG AUTO WHEEL CO LTD            |
+
+## Marketing AI Agent Workflow Blueprint (Vietnamese)
+A practical blueprint for building a role-based multi-agent operating model for Marketing is available at `marketing_ai_agent_blueprint.md`.
+
+## AI Agent Workflow Evaluator (Single-file)
+A runnable single-file AI agent is available at `ai_agent_workflow.py`.
+
+It accepts JSON task input, analyzes requirement wording and deliverables, then returns:
+- adjustment requests,
+- completion status (`COMPLETED` / `NEEDS_REVISION`),
+- detailed requirement-by-requirement analysis.
+
+Quick run:
+```bash
+python ai_agent_workflow.py --input task.json --pretty
+```
